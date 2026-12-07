@@ -1,0 +1,33 @@
+{
+  "name": "互動深度書庫｜黎曼猜想・薛西弗斯神話・深度烏托邦",
+  "short_name": "互動書庫",
+  "description": "多書繁體中文互動深度閱讀與數學專書平台，支援手機離線閱讀與進度保存。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08070b",
+  "theme_color": "#08070b",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

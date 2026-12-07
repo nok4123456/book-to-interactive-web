@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2ede4;
+  --bg-inset: #eae3d5;
+  --bg-observatory: #121b26;
+  --bg-observatory-elevated: #1b2838;
+
+  --ink-primary: #18212c;
+  --ink-secondary: #4a5568;
+  --ink-muted: #6b7280;
+  --ink-inverse: #f4f1ea;
+
+  --accent-primary: #1b4d5c;
+  --accent-primary-hover: #143b47;
+  --accent-primary-soft: #e6f0f3;
+  --accent-brass: #b45309;
+  --accent-brass-soft: #fef3e2;
+  --accent-sage: #25644a;
+  --accent-sage-soft: #e7f4ee;
+  --accent-crimson: #9b2c2c;
+  --accent-crimson-soft: #fdecec;
+
+  --border-subtle: #e2dacb;
+  --border-strong: #c8bca8;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-serif-tc {
+    font-family: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+  }
+
+  code, pre, .font-mono-tech {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* Custom accessible range sliders for interactive labs */
+input[type="range"].lab-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--border-subtle);
+  outline: none;
+}
+
+input[type="range"].lab-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].lab-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: var(--accent-brass);
+}
+
+input[type="range"].lab-slider:focus-visible {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 4px;
+}
+
+input[type="range"].lab-slider-dark {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #2f4054;
+  outline: none;
+}
+
+input[type="range"].lab-slider-dark::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #e5a93c;
+  border: 2px solid #121b26;
+  cursor: pointer;
+}
+
+/* Subtle paper rule divider */
+.book-rule {
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Minimalist dark academic textbook scope (Riemann Hypothesis) */
+.rh-shell {
+  background-color: #08070b;
+  color: #f2f2f2;
+  font-family: "Inter", "Noto Sans TC", "PingFang TC", system-ui, -apple-system, sans-serif;
+}
+
+.rh-shell h1,
+.rh-shell h2,
+.rh-shell h3 {
+  font-family: "Inter", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.rh-shell .katex {
+  font-size: 1.04em;
+  color: #f4f4f5;
+}
+
+.rh-shell .rh-math-display .katex-display {
+  margin: 0.25rem 0;
+}
+
+input[type="range"].rh-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: #23232e;
+  outline: none;
+}
+
+input[type="range"].rh-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #f2f2f2;
+  border: 2px solid #08070b;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].rh-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
